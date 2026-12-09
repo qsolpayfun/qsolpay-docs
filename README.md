@@ -18,3 +18,9 @@ qSolPay is a Solana app for assigning Pump.fun creator fees to an X or GitHub ac
 The website and account, coin, launch-status, and card-status APIs are deployed. Live X and GitHub sign-in, a wallet-signed mainnet launch, finalized fee collection, and issuer-backed card issuance and funding are still being verified. The current public site reports whether those services are available.
 
 [Pump.fun creator-fee sharing](https://github.com/pump-fun/pump-public-docs/blob/main/docs/instructions/CREATOR_FEE_SHARING.md) · [Blip developer documentation](https://blipcards.app/developers)
+
+## Developer files
+
+- [Launch, treasury, and API guide](./fee-routing.md)
+- [Source bundle and local setup](./source.md)
+- [Download qSolPay source ZIP](./qsolpay-source.zip)
